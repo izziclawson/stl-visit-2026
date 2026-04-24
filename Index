@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>stl visit</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #000; /* change if you want */
+      font-family: sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+    }
+
+    .container img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- 🔗 OPTION A: Clickable Canva image -->
+    <a href="PASTE_YOUR_COUNTDOWN_LINK_HERE" target="_blank">
+      <img src="PASTE_YOUR_IMAGE_URL_HERE" alt="Countdown Link" />
+    </a>
+
+    <!-- 🔽 OPTION B: If Canva gives you EMBED CODE instead -->
+    <!-- Paste your Canva embed code right below this line -->
+
+    
+
+    <!-- 🔽 OPTIONAL: If you want to embed the countdown directly -->
+    <!-- Paste countdown embed iframe here -->
+
+    
+
+  </div>
+</body>
+</html>
